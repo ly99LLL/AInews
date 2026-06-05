@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#0f0f1a"/>
+  <defs>
+    <radialGradient id="g1" cx="20%" cy="0%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="transparent"/>
+    </radialGradient>
+    <radialGradient id="g2" cx="80%" cy="100%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="transparent"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#g1)"/>
+  <rect width="1200" height="630" fill="url(#g2)"/>
+  <text x="600" y="270" text-anchor="middle" font-family="system-ui,sans-serif" font-size="80" font-weight="800" fill="white">
+    DarkNews
+  </text>
+  <text x="600" y="350" text-anchor="middle" font-family="system-ui,sans-serif" font-size="28" fill="#8b8b9e">
+    实时AI信息聚合平台
+  </text>
+  <text x="600" y="420" text-anchor="middle" font-family="system-ui,sans-serif" font-size="18" fill="#5c5c75">
+    追踪全球AI前沿 · 精准垂直搜索 · 每日简报
+  </text>
+</svg>
